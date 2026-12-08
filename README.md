@@ -1,4 +1,4 @@
-# HypergraphSynergy
+# Syn-ACH
 This is the Pytorch implementation for our paper: Dual-view Representation Learning for Drug Synergy Prediction via Atomic-level Cross-attention and Hypergraph Neural Networks.
 
 # Requirements
